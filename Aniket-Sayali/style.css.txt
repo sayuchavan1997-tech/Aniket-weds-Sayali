@@ -1,0 +1,59 @@
+body {
+  margin:0;
+  font-family:'Playfair Display', serif;
+  background:#fdf6f0;
+  text-align:center;
+}
+
+/* HERO */
+.hero {
+  height:100vh;
+  background:url('images/couple.jpg') center/cover no-repeat;
+  position:relative;
+}
+
+.overlay {
+  background:rgba(0,0,0,0.4);
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  color:white;
+}
+
+h1 {
+  font-family:'Great Vibes';
+  font-size:70px;
+  margin:0;
+}
+
+.section {
+  padding:60px 20px;
+}
+
+.pink {
+  background:#fce4ec;
+}
+
+.events {
+  display:flex;
+  justify-content:center;
+  gap:40px;
+}
+
+.gallery img {
+  width:250px;
+  margin:10px;
+  border-radius:10px;
+}
+
+iframe {
+  width:90%;
+  height:300px;
+  border:none;
+}
+
+#countdown {
+  font-size:22px;
+  margin-top:20px;
+}
